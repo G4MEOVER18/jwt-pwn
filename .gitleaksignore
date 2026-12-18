@@ -1,0 +1,6 @@
+# Gepruefte Fehlalarme der Geheimnissuche (Arbeitsbaum, --no-git).
+# Format datei:regel:zeile. Geprueft 2026-12-18 von Hand, Werte angesehen:
+# README-Beispieltokens mit alg=none und leerer Signatur (Demo des Angriffs), kein Schluessel.
+# Jeder neue Fund blockiert weiter.
+README.md:jwt:53
+README.md:jwt:57
